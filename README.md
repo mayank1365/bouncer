@@ -2,7 +2,7 @@
 
 **Decides which support emails are safe to answer automatically, and sends the rest to the right person.**
 
-![tests](https://github.com/YOUR-USERNAME/bouncer/actions/workflows/test.yml/badge.svg)
+![tests](https://github.com/mayank1365/bouncer/actions/workflows/test.yml/badge.svg)
 
 **[See the decision for all 24 sample emails →](out/review.md)**  ·  **[Note to the client →](NOTE_TO_CLIENT.md)**
 
