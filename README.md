@@ -20,7 +20,7 @@ Bouncer is the part that has to be right before any AI writes a word. For each e
 | `draft` | Safe to answer from the ticket record. A reply is prepared for one-click approval. |
 | `human` | A person must decide or act. Bouncer names the team and gives the reason. |
 | `no_reply` | Not a customer (supplier invoice, sales pitch). |
-
+ 
 Everything here uses invented data. No API key, no network, standard library only.
 
 ## Run it
